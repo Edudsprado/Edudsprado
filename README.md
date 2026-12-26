@@ -9,7 +9,7 @@ Continuo construindo minha base em **Segurança da Informação**, com interesse
 ## 🧑‍💻 Formação e interesses
 
 - 🎓 Bacharelado em Ciência da Computação — em andamento.
-- 🌐 Graduação tecnológica em Redes de Computadores — em andamento.
+- 🌐 Graduação tecnológica em Redes de Computadores — Finalizado.
 - 💻 Desenvolvimento de sites e interfaces responsivas.
 - 🐧 Estudos de Linux, redes, sistemas operacionais e Python.
 - 🔐 Aprendizado de cibersegurança e análise de vulnerabilidades em laboratório.
